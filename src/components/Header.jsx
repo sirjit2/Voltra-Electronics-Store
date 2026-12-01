@@ -1,12 +1,13 @@
 import { Menu, ShoppingBag, X, Zap } from 'lucide-react'
 import { useState } from 'react'
+import { Link } from 'react-router'
 import { store } from '../data'
 
 const links = [
-  ['Categories', '#categories'],
-  ['Products', '#products'],
-  ['Spotlight', '#spotlight'],
-  ['Contact', '#contact'],
+  ['Categories', '/#categories'],
+  ['Products', '/popular'],
+  ['Spotlight', '/#spotlight'],
+  ['Contact', { hash: '#contact' }], // the footer is on every page
 ]
 
 export default function Header({ count, onCart }) {
@@ -17,18 +18,18 @@ export default function Header({ count, onCart }) {
       <div className="wrap">
         <div className="rounded-3xl border border-white/10 bg-ink/70 backdrop-blur-xl">
           <div className="flex h-16 items-center justify-between pr-3 pl-5">
-            <a href="#top" className="flex items-center gap-2.5 font-display text-lg font-bold">
+            <Link to="/" className="flex items-center gap-2.5 font-display text-lg font-bold">
               <span className="grid size-8 place-items-center rounded-xl bg-volt text-ink">
                 <Zap className="size-4 fill-current" />
               </span>
               {store.name}
-            </a>
+            </Link>
 
             <nav className="hidden gap-1 md:flex">
               {links.map(([label, href]) => (
-                <a key={href} href={href} className="rounded-full px-4 py-2 text-sm font-semibold text-white/70 transition hover:bg-white/10 hover:text-white">
+                <Link key={label} to={href} className="rounded-full px-4 py-2 text-sm font-semibold text-white/70 transition hover:bg-white/10 hover:text-white">
                   {label}
-                </a>
+                </Link>
               ))}
             </nav>
 
@@ -47,9 +48,9 @@ export default function Header({ count, onCart }) {
           {open && (
             <nav className="grid border-t border-white/10 p-3 md:hidden">
               {links.map(([label, href]) => (
-                <a key={href} href={href} onClick={() => setOpen(false)} className="rounded-xl px-3 py-3 font-semibold hover:bg-white/10">
+                <Link key={label} to={href} onClick={() => setOpen(false)} className="rounded-xl px-3 py-3 font-semibold hover:bg-white/10">
                   {label}
-                </a>
+                </Link>
               ))}
             </nav>
           )}

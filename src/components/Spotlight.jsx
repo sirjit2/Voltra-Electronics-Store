@@ -8,7 +8,7 @@ const features = [
   { icon: Bluetooth, title: 'Wireless freedom', text: 'Pair with your phone or laptop in seconds.' },
 ]
 
-const spotlight = products[0]
+const spotlight = products.find((product) => product.id === 'sony-wh-1000xm6')
 
 export default function Spotlight({ onAdd }) {
   return (

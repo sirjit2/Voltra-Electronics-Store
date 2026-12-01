@@ -1,5 +1,6 @@
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
-import { store } from '../data'
+import { Link } from 'react-router'
+import { categories, store } from '../data'
 import Reveal from './Reveal'
 
 export default function Footer() {
@@ -23,9 +24,10 @@ export default function Footer() {
           </div>
           <nav className="grid content-start gap-3 text-sm text-white/60">
             <p className="font-bold text-white">Explore</p>
-            <a href="#categories" className="hover:text-volt">Categories</a>
-            <a href="#products" className="hover:text-volt">Products</a>
-            <a href="#spotlight" className="hover:text-volt">Spotlight</a>
+            <Link to="/popular" className="hover:text-volt">Popular picks</Link>
+            {categories.map((category) => (
+              <Link key={category.slug} to={`/${category.slug}`} className="hover:text-volt">{category.name}</Link>
+            ))}
           </nav>
           <address className="grid content-start gap-3 text-sm text-white/60 not-italic">
             <p className="font-bold text-white">Contact</p>

@@ -4,7 +4,7 @@ A landing page for an electronics store, built with React, JavaScript, Vite and 
 
 ## Features
 
-- Product listing with category filters
+- A page for each category, plus a popular picks page
 - Shopping cart saved in the browser
 - Order by email
 - Layout for desktop and mobile
@@ -31,4 +31,8 @@ Open the local URL shown in the terminal (usually http://localhost:5173/).
 
 ## Editing store content
 
-Store details, products and categories are in `src/data.js`. The contact details there are sample values, so replace them before launch.
+Store details, products and categories are in `src/data.js`. The contact details there are sample values, so replace them before launch. Check product prices regularly, and replace the illustrative photos with real product photos.
+
+## Deploying
+
+The site uses page addresses such as `/laptops`, so configure your host to serve `index.html` for unknown paths.

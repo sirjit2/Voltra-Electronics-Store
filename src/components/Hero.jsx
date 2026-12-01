@@ -1,5 +1,6 @@
 import { ArrowRight, Headphones, ShieldCheck, Truck, Wallet } from 'lucide-react'
 import { motion } from 'motion/react'
+import { Link } from 'react-router'
 
 const perks = [
   { icon: Truck, title: 'Fast delivery', text: 'To your doorstep' },
@@ -53,9 +54,9 @@ export default function Hero() {
               <p className="text-xs font-bold tracking-[0.18em] text-volt uppercase">Featured</p>
               <h2 className="mt-1 text-xl font-semibold sm:text-3xl">Creator laptops</h2>
             </div>
-            <a href="#products" aria-label="See laptops" className="grid size-12 shrink-0 place-items-center rounded-full bg-white text-ink transition hover:bg-volt">
+            <Link to="/laptops" aria-label="See laptops" className="grid size-12 shrink-0 place-items-center rounded-full bg-white text-ink transition hover:bg-volt">
               <ArrowRight className="size-5 -rotate-45" />
-            </a>
+            </Link>
           </div>
         </motion.div>
 
