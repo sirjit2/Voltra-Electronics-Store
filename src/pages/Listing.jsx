@@ -9,8 +9,8 @@ export default function Listing({ onAdd }) {
   const { slug } = useParams()
   const category = categories.find((entry) => entry.slug === slug)
   if (!category) return <Navigate to="/" replace />
-  // Apple-only categories live on the Apple page.
-  if (category.hideTile) return <Navigate to="/apple" replace />
+  // Categories without their own page are shown on another one.
+  if (category.hideTile) return <Navigate to={category.page ?? '/apple'} replace />
 
   const items = inCategory(slug)
 

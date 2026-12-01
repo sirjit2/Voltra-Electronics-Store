@@ -1,3 +1,4 @@
+import { accessories } from "./accessoryProducts";
 import { apple } from "./appleProducts";
 import { more } from "./moreProducts";
 import { photos } from "./photos";
@@ -33,6 +34,9 @@ export const categories = [
     // Listed in the footer and on the Apple page, without a home page tile.
     hideTile: true,
   },
+  { slug: "mice", name: "Mice", blurb: "Desk accessories", hideTile: true, page: "/accessories" },
+  { slug: "mousepads", name: "Mouse pads", blurb: "Desk accessories", hideTile: true, page: "/accessories" },
+  { slug: "webcams", name: "Webcams", blurb: "Desk accessories", hideTile: true, page: "/accessories" },
   { slug: "desktops", name: "Desktops", blurb: "Mac mini and Mac Studio", hideTile: true },
   { slug: "ipads", name: "iPads", blurb: "Apple tablets", hideTile: true },
   { slug: "apple-accessories", name: "Apple accessories", blurb: "Cases, chargers, keyboards and bands", hideTile: true },
@@ -111,6 +115,7 @@ const appleProducts = apple.map(([category, id, name, tagline, price]) =>
 
 export const products = [
   ...appleProducts,
+  ...accessories.map(([category, id, name, tagline, price]) => item(category)(id, name, tagline, price)),
   ...more.map(([category, id, name, tagline, price]) => item(category)(id, name, tagline, price)),
   laptop(
     "dell-xps-13-9350",

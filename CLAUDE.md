@@ -29,7 +29,8 @@ A portfolio project, not a real shop. React with plain JavaScript (no TypeScript
 - Aim for at least 10 products in each group.
 - The Laptops page excludes MacBooks, which are on the Apple page.
 - The home page shows popular picks without category filter buttons.
-- Product pictures are real, distinct product shots on white.
+- Product pictures are real, distinct PNG product shots (official ones where possible), with transparent backgrounds.
+- Accessories covers keyboards, mice, mouse pads and webcams.
 
 ## Git
 
