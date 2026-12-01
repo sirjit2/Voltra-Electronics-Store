@@ -1,0 +1,36 @@
+import { ArrowUpRight } from 'lucide-react'
+import { categories } from '../data'
+import Reveal from './Reveal'
+
+export default function Categories({ onSelect }) {
+  return (
+    <section id="categories" className="wrap py-24 sm:py-32">
+      <Reveal>
+        <p className="text-xs font-bold tracking-[0.2em] text-volt uppercase">Shop by category</p>
+        <h2 className="mt-4 max-w-2xl text-4xl leading-[1.05] font-semibold sm:text-6xl">
+          Find your next <span className="text-white/40">favourite device.</span>
+        </h2>
+      </Reveal>
+
+      <div className="mt-12 grid gap-5 lg:grid-cols-12">
+        {categories.map((category, index) => (
+          <Reveal key={category.name} className={category.span} delay={(index % 2) * 0.1}>
+            <a href="#products" onClick={() => onSelect(category.name)} className="group relative block h-80 overflow-hidden rounded-[2rem] bg-panel sm:h-[26rem]">
+              <img src={category.image} alt="" loading="lazy" className="size-full object-cover transition duration-700 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-8">
+                <div>
+                  <h3 className="text-3xl font-semibold">{category.name}</h3>
+                  <p className="mt-1 text-sm text-white/70">{category.blurb}</p>
+                </div>
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:bg-volt group-hover:text-ink">
+                  <ArrowUpRight className="size-5" />
+                </span>
+              </div>
+            </a>
+          </Reveal>
+        ))}
+      </div>
+    </section>
+  )
+}
