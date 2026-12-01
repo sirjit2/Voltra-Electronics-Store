@@ -1,5 +1,5 @@
 import PageLayout from '../components/PageLayout'
-import { products } from '../data'
+import { products } from '../catalog'
 import { photos } from '../photos'
 
 export default function Credits() {

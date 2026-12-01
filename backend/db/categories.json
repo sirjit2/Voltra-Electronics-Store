@@ -1,0 +1,16 @@
+[
+  {"slug":"laptops","name":"Laptops"},
+  {"slug":"iphones","name":"iPhones"},
+  {"slug":"mice","name":"Mice"},
+  {"slug":"mousepads","name":"Mouse pads"},
+  {"slug":"webcams","name":"Webcams"},
+  {"slug":"desktops","name":"Desktops"},
+  {"slug":"ipads","name":"iPads"},
+  {"slug":"apple-accessories","name":"Apple accessories"},
+  {"slug":"headphones","name":"Headphones"},
+  {"slug":"earbuds","name":"Earbuds"},
+  {"slug":"smartwatches","name":"Smartwatches"},
+  {"slug":"speakers","name":"Speakers"},
+  {"slug":"keyboards","name":"Keyboards"},
+  {"slug":"console","name":"Console"}
+]

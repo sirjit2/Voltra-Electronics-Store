@@ -9,18 +9,46 @@ A landing page for an electronics store, built with React, JavaScript, Vite and 
 - Order by email
 - Layout for desktop and mobile
 
+## Project structure
+
+- `frontend/`: the website
+- `backend/`: the API server (Express and PostgreSQL)
+
 ## Getting started
 
-You need [Node.js](https://nodejs.org/) installed.
+You need [Node.js](https://nodejs.org/) installed. Run the two parts in separate terminals.
+
+Frontend:
 
 ```bash
+cd frontend
 npm install
 npm run dev
 ```
 
 Open the local URL shown in the terminal (usually http://localhost:5173/).
 
-## Scripts
+Backend (needs [PostgreSQL](https://www.postgresql.org/)). Create a database named `voltra`, copy `backend/.env.example` to `backend/.env` and put your password in it. Then:
+
+```bash
+cd backend
+npm install
+npm run db:seed
+npm run dev
+```
+
+`db:seed` creates the tables and loads the products. The website reads its products from the API, so keep the backend running.
+
+| Route | Returns |
+|---|---|
+| `/api/health` | Server and database status |
+| `/api/categories` | All categories |
+| `/api/products` | All products, or one category with `?category=laptops` |
+| `/api/products/:id` | One product |
+
+## Frontend scripts
+
+Run these inside `frontend/`.
 
 | Command | Description |
 |---|---|
@@ -31,14 +59,14 @@ Open the local URL shown in the terminal (usually http://localhost:5173/).
 
 ## Editing store content
 
-Store details, products and categories are in `src/data.js`. The contact details there are sample values, so replace them before launch. Check product prices regularly.
+Products and prices are in `backend/db/products.json`; run `npm run db:seed` after changing them. Deleted products stay in the database until removed there. Store details and category tiles are in `frontend/src/data.js`.
 
 ## Product photos
 
-Photos live in `public/images/products/` and are listed in `src/photos.js`. Products without an entry show "Photo coming soon". Sources appear on the `/credits` page.
+Photos live in `frontend/public/images/products/` and are listed in `frontend/src/photos.js`. Products without an entry show "Photo coming soon". Sources appear on the `/credits` page.
 
 This is a portfolio project, not a real shop. Some images belong to the product brands and retailers; replace them with licensed images before any commercial use.
 
 ## Deploying
 
-The site uses page addresses such as `/laptops`, so configure your host to serve `index.html` for unknown paths.
+The site uses page addresses such as `/laptops`, so configure your host to serve `index.html` for unknown paths. The backend and database must be hosted too, with `/api` requests sent to the backend.

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { products } from './data'
+import { products } from './catalog'
 
 const KEY = 'voltra-cart'
 

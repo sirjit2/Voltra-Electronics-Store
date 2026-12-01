@@ -1,6 +1,7 @@
 import PageLayout from '../components/PageLayout'
 import ProductTabs from '../components/ProductTabs'
-import { categories, popularProducts } from '../data'
+import { popularProducts } from '../catalog'
+import { categories } from '../data'
 import { byIds } from '../productGroups'
 
 export default function Popular({ onAdd }) {

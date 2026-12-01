@@ -1,0 +1,1992 @@
+[
+  {
+    "id": "macbook-air-13-m5",
+    "name": "Apple MacBook Air (13-inch, M5 Chip)",
+    "category": "laptops",
+    "tagline": "10C CPU, 8C GPU, 16GB RAM, 512GB SSD",
+    "price": 234900,
+    "image": "/images/products/macbook-air-13-m5.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "macbook-air-15-m5",
+    "name": "Apple MacBook Air (15-inch, M5 chip)",
+    "category": "laptops",
+    "tagline": "10C CPU, 10C GPU, 16GB RAM, 512GB SSD",
+    "price": 269900,
+    "image": "/images/products/macbook-air-15-m5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-mac-mini-m4-chip-10gpu-16-gb-ram-256gb",
+    "name": "Apple Mac mini (M4 Chip)",
+    "category": "desktops",
+    "tagline": "10C CPU, 10C GPU, 16GB RAM, 256GB SSD",
+    "price": 145000,
+    "image": "/images/products/apple-mac-mini-m4-chip-10gpu-16-gb-ram-256gb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-mac-studio-m5-max-chip",
+    "name": "Apple Mac Studio M5 Max Chip",
+    "category": "desktops",
+    "tagline": "M5 Max, 18C CPU, 32C GPU, 36GB RAM, 512 GB SSD",
+    "price": 489000,
+    "image": "/images/products/apple-mac-studio-m5-max-chip.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-macbook-neo",
+    "name": "Apple MacBook Neo",
+    "category": "laptops",
+    "tagline": "6C CPU, 5C GPU, 8GB, 256GB",
+    "price": 135000,
+    "image": "/images/products/apple-macbook-neo.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "macbook-neo-with-touch-id",
+    "name": "Apple MacBook Neo with Touch ID",
+    "category": "laptops",
+    "tagline": "6C CPU, 5C GPU, 8GB, 512GB",
+    "price": 154000,
+    "image": "/images/products/macbook-neo-with-touch-id.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "macbook-pro-14-inch-m5-chip-16gb-ram-1tb",
+    "name": "Apple MacBook Pro 14 inch M5 Chip",
+    "category": "laptops",
+    "tagline": "10C CPU, 10C GPU, 16GB RAM, 1TB SSD",
+    "price": 379500,
+    "image": "/images/products/macbook-pro-14-inch-m5-chip-16gb-ram-1tb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-mac-mini-m4-chip-10-gpu-16gb-ram-512-gb",
+    "name": "Apple Mac mini (M4 Chip)",
+    "category": "desktops",
+    "tagline": "10C CPU, 10C GPU, 16GB RAM, 512GB SSD",
+    "price": 182500,
+    "image": "/images/products/apple-mac-mini-m4-chip-10-gpu-16gb-ram-512-gb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "macbook-air-13-inch-m5-16gb-1tb-10c-gpu",
+    "name": "Apple MacBook Air (13-inch, M5 Chip)",
+    "category": "laptops",
+    "tagline": "10C CPU, 10C GPU, 16GB RAM, 1TB SSD",
+    "price": 289900,
+    "image": "/images/products/macbook-air-13-inch-m5-16gb-1tb-10c-gpu.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "macbook-pro-14-inch-m5-10c-cpu-10c-gpu-24gb-1tb",
+    "name": "Apple MacBook Pro 14 inch M5 Chip",
+    "category": "laptops",
+    "tagline": "10C CPU, 10C GPU, 24GB RAM, 1TB SSD",
+    "price": 415000,
+    "image": "/images/products/macbook-pro-14-inch-m5-10c-cpu-10c-gpu-24gb-1tb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-mac-mini-m6-16-gb-ram-256-gb",
+    "name": "Apple Mac Mini M6",
+    "category": "desktops",
+    "tagline": "12C CPU, 12C GPU, 16GB RAM, 256GB SSD",
+    "price": 175000,
+    "image": "/images/products/apple-mac-mini-m6-16-gb-ram-256-gb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-mac",
+    "name": "Apple MacBook Air (13-inch, M5 Chip)",
+    "category": "laptops",
+    "tagline": "10C CPU, 10C GPU, 24GB RAM, 1TB SSD",
+    "price": 342500,
+    "image": "/images/products/apple-mac.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-15",
+    "name": "Apple iPhone 15",
+    "category": "iphones",
+    "tagline": "",
+    "price": 148299,
+    "image": "/images/products/iphone-15.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-16",
+    "name": "Apple iPhone 16",
+    "category": "iphones",
+    "tagline": "",
+    "price": 167599,
+    "image": "/images/products/iphone-16.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-17-pro",
+    "name": "Apple iPhone 17 Pro - 256GB",
+    "category": "iphones",
+    "tagline": "",
+    "price": 221299,
+    "image": "/images/products/iphone-17-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-17-pro-max",
+    "name": "Apple iPhone 17 Pro Max - 256GB",
+    "category": "iphones",
+    "tagline": "",
+    "price": 242499,
+    "image": "/images/products/iphone-17-pro-max.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-17e",
+    "name": "Apple iPhone 17e",
+    "category": "iphones",
+    "tagline": "",
+    "price": 132499,
+    "image": "/images/products/iphone-17e.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-18-pro-max",
+    "name": "Apple iPhone 18 Pro Max",
+    "category": "iphones",
+    "tagline": "",
+    "price": 279900,
+    "image": "/images/products/iphone-18-pro-max.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-air",
+    "name": "Apple iPhone Air",
+    "category": "iphones",
+    "tagline": "",
+    "price": 190699,
+    "image": "/images/products/iphone-air.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-iphone17",
+    "name": "Apple iPhone 17",
+    "category": "iphones",
+    "tagline": "",
+    "price": 188499,
+    "image": "/images/products/apple-iphone17.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-17-pro-1tb",
+    "name": "Apple iPhone 17 Pro - 1TB",
+    "category": "iphones",
+    "tagline": "1TB",
+    "price": 305699,
+    "image": "/images/products/iphone-17-pro-1tb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-18-pro",
+    "name": "Apple iPhone 18 Pro",
+    "category": "iphones",
+    "tagline": "",
+    "price": 259900,
+    "image": "/images/products/iphone-18-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-duo-new",
+    "name": "Apple iPhone Duo",
+    "category": "iphones",
+    "tagline": "",
+    "price": 430900,
+    "image": "/images/products/iphone-duo-new.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "iphone-16-plus",
+    "name": "Apple iPhone 16 Plus",
+    "category": "iphones",
+    "tagline": "128GB",
+    "price": 149600,
+    "image": "/images/products/iphone-16-plus.png",
+    "caption": "Pictured: iPhone 16 and 16 Plus",
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-11inch-a16-wifi-cellular-nepal",
+    "name": "Apple iPad (11-Inch, A16 Chip)",
+    "category": "ipads",
+    "tagline": "128GB Wi-Fi + Cellular",
+    "price": 119000,
+    "image": "/images/products/apple-ipad-11inch-a16-wifi-cellular-nepal.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-11inch-a16-nepal",
+    "name": "Apple iPad A16 Chip 11\" - 128 GB",
+    "category": "ipads",
+    "tagline": "128GB",
+    "price": 88000,
+    "image": "/images/products/apple-ipad-11inch-a16-nepal.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-a16-chip-11-inch-256-gb",
+    "name": "Apple iPad A16 Chip 11\" - 256 GB",
+    "category": "ipads",
+    "tagline": "256 GB",
+    "price": 105000,
+    "image": "/images/products/apple-ipad-a16-chip-11-inch-256-gb.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-air-11-inch-m4-128gb-wi-fi",
+    "name": "Apple iPad Air 11-inch M4 - 128GB Wi-Fi",
+    "category": "ipads",
+    "tagline": "128GB Wi-Fi",
+    "price": 138900,
+    "image": "/images/products/apple-ipad-air-11-inch-m4-128gb-wi-fi.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-pro-11-inch-m5-chip",
+    "name": "Apple iPad Pro 11-inch M5 Chip",
+    "category": "ipads",
+    "tagline": "",
+    "price": 229500,
+    "image": "/images/products/apple-ipad-pro-11-inch-m5-chip.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-pro-11-inch-m5-chip-wifi-and-cellular",
+    "name": "Apple iPad Pro 11-inch M5 Chip WiFi + Cellular",
+    "category": "ipads",
+    "tagline": "",
+    "price": 267500,
+    "image": "/images/products/apple-ipad-pro-11-inch-m5-chip-wifi-and-cellular.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-pro-m5",
+    "name": "Apple iPad Pro 13-inch M5 Chip",
+    "category": "ipads",
+    "tagline": "",
+    "price": 289000,
+    "image": "/images/products/apple-ipad-pro-m5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-pro-13-inch-m5-chip-wifi-and-cellular",
+    "name": "Apple iPad Pro 13-inch M5 Chip WiFi + Cellular",
+    "category": "ipads",
+    "tagline": "",
+    "price": 324500,
+    "image": "/images/products/apple-ipad-pro-13-inch-m5-chip-wifi-and-cellular.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-air-11-inch-m4-256gb-wi-fi",
+    "name": "Apple iPad Air 11-inch M4 - 256GB Wi-Fi",
+    "category": "ipads",
+    "tagline": "256GB Wi-Fi",
+    "price": 156000,
+    "image": "/images/products/apple-ipad-air-11-inch-m4-256gb-wi-fi.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-air-11-inch-m4-512gb-wi-fi",
+    "name": "Apple iPad Air 11-inch M4 - 512GB Wi-Fi",
+    "category": "ipads",
+    "tagline": "512GB Wi-Fi",
+    "price": 202500,
+    "image": "/images/products/apple-ipad-air-11-inch-m4-512gb-wi-fi.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-air-11-inch-m4-1tb-wi-fi",
+    "name": "Apple iPad Air 11-inch M4 - 1TB Wi-Fi",
+    "category": "ipads",
+    "tagline": "1TB",
+    "price": 259000,
+    "image": "/images/products/apple-ipad-air-11-inch-m4-1tb-wi-fi.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-ipad-air-11-inch-m4-128gb-wi-fi-plus-cellular",
+    "name": "Apple iPad Air 11-inch M4 128GB Wifi + Cellular",
+    "category": "ipads",
+    "tagline": "128GB WIFI + Cellular",
+    "price": 175000,
+    "image": "/images/products/apple-ipad-air-11-inch-m4-128gb-wi-fi-plus-cellular.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-pro-3",
+    "name": "Apple AirPods Pro 3",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 48000,
+    "image": "/images/products/apple-airpods-pro-3.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "apple-airpods-max-2",
+    "name": "Apple AirPods Max 2",
+    "category": "headphones",
+    "tagline": "",
+    "price": 123500,
+    "image": "/images/products/apple-airpods-max-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods4",
+    "name": "Apple AirPods 4",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 25000,
+    "image": "/images/products/apple-airpods4.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-5-anc",
+    "name": "Apple AirPods 5",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 31000,
+    "image": "/images/products/apple-airpods-5-anc.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-5-with-wireless-charging-case",
+    "name": "Apple AirPods 5 with Wireless Charging Case",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 36500,
+    "image": "/images/products/apple-airpods-5-with-wireless-charging-case.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods4withactivenoisecancellation",
+    "name": "Apple AirPods 4 with ANC",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 35000,
+    "image": "/images/products/apple-airpods4withactivenoisecancellation.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-earpods-usb-c",
+    "name": "Apple EarPods (USB-C)",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 4500,
+    "image": "/images/products/apple-earpods-usb-c.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-earpods-with-lightning-connector",
+    "name": "Apple EarPods (Lightning Connector)",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 4500,
+    "image": "/images/products/apple-earpods-with-lightning-connector.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-earpods-with-headphone-plug",
+    "name": "Apple EarPods (3.5mm Headphone Plug)",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 4500,
+    "image": "/images/products/apple-earpods-with-headphone-plug.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-pro-2",
+    "name": "Apple AirPods Pro 2 (USB-C)",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 37000,
+    "image": "/images/products/apple-airpods-pro-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-3",
+    "name": "Apple AirPods (3rd generation)",
+    "category": "earbuds",
+    "tagline": "",
+    "price": 31500,
+    "image": "/images/products/apple-airpods-3.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airpods-max-usb-c",
+    "name": "Apple AirPods Max (USB-C)",
+    "category": "headphones",
+    "tagline": "",
+    "price": 105000,
+    "image": "/images/products/apple-airpods-max-usb-c.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-se-3",
+    "name": "Apple Watch SE 3 - 40mm",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 57500,
+    "image": "/images/products/apple-watch-se-3.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "apple-watch-series-12",
+    "name": "Apple Watch Series 12 - 42mm",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 92500,
+    "image": "/images/products/apple-watch-series-12.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-series-12-46mm",
+    "name": "Apple Watch Series 12 - 46 mm",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 104000,
+    "image": "/images/products/apple-watch-series-12-46mm.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-series-12-milanese-loop",
+    "name": "Apple Watch Series 12 - Milanese Loop",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 104000,
+    "image": "/images/products/apple-watch-series-12-milanese-loop.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-smart-watch",
+    "name": "Apple Watch Ultra 3 - Alpine Loop",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 158000,
+    "image": "/images/products/apple-smart-watch.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-milanese-loop",
+    "name": "Apple Watch Ultra 3 - Milanese Loop",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 182000,
+    "image": "/images/products/apple-milanese-loop.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-ultra-4-desert-alpine-loop",
+    "name": "Apple Watch Ultra 4 - Desert Alpine Loop",
+    "category": "smartwatches",
+    "tagline": "GPS + Cellular 49mm",
+    "price": 178500,
+    "image": "/images/products/apple-watch-ultra-4-desert-alpine-loop.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-ultra-4-ocean-band",
+    "name": "Apple Watch Ultra 4 - Ocean Band",
+    "category": "smartwatches",
+    "tagline": "GPS + Cellular 49mm",
+    "price": 178500,
+    "image": "/images/products/apple-watch-ultra-4-ocean-band.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-ultra-4-titanium-milanese-loop",
+    "name": "Apple Watch Ultra 4 - Titanium Milanese Loop",
+    "category": "smartwatches",
+    "tagline": "GPS + Cellular 49mm",
+    "price": 199900,
+    "image": "/images/products/apple-watch-ultra-4-titanium-milanese-loop.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-ultra-4-trail-loop",
+    "name": "Apple Watch Ultra 4 - Trail Loop",
+    "category": "smartwatches",
+    "tagline": "GPS + Cellular 49mm",
+    "price": 178500,
+    "image": "/images/products/apple-watch-ultra-4-trail-loop.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-s3-44mm",
+    "name": "Apple Watch SE 3 - 44mm",
+    "category": "smartwatches",
+    "tagline": "",
+    "price": 64500,
+    "image": "/images/products/apple-s3-44mm.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-watch-series-11",
+    "name": "Apple Watch Series 11",
+    "category": "smartwatches",
+    "tagline": "42mm",
+    "price": 76000,
+    "image": "/images/products/apple-watch-series-11.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "apple-airtag1-pack-itp",
+    "name": "Apple AirTag (2nd Gen) - 1 Pack",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 5500,
+    "image": "/images/products/apple-airtag1-pack-itp.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-airtag4-pack-itp",
+    "name": "Apple AirTag (2nd Gen) - 4 Pack",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 17500,
+    "image": "/images/products/apple-airtag4-pack-itp.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-magic-mouse-black",
+    "name": "Apple Magic Mouse",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 19000,
+    "image": "/images/products/apple-magic-mouse-black.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-magic-keyboard-with-touch-id-new",
+    "name": "Apple Magic Keyboard with Touch ID",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 28500,
+    "image": "/images/products/apple-magic-keyboard-with-touch-id-new.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-magic-trackpad",
+    "name": "Apple Magic Trackpad",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 24500,
+    "image": "/images/products/apple-magic-trackpad.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-pencil-pro",
+    "name": "Apple Pencil Pro",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 28000,
+    "image": "/images/products/apple-pencil-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-pencil-usb-c",
+    "name": "Apple Pencil USB-C",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 17000,
+    "image": "/images/products/apple-pencil-usb-c.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-magsafe-charger-for-iphone",
+    "name": "Apple MagSafe Charger for iPhone",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 7500,
+    "image": "/images/products/apple-magsafe-charger-for-iphone.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-20w-usb-c-power-adapter",
+    "name": "Apple 20W USB-C Power Adapter (2-Pin Round)",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 4500,
+    "image": "/images/products/apple-20w-usb-c-power-adapter.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-iphone-18-pro-silicone-case-magsafe",
+    "name": "Apple iPhone 18 Pro Silicone Case with MagSafe",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 12000,
+    "image": "/images/products/apple-iphone-18-pro-silicone-case-magsafe.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-iphone-18-pro-max-clear-case-magsafe",
+    "name": "Apple iPhone 18 Pro Max Clear Case with MagSafe",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 12000,
+    "image": "/images/products/apple-iphone-18-pro-max-clear-case-magsafe.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "apple-smart-folio-ipad-air",
+    "name": "Apple Smart Folio for iPad Air 11-Inch (M4)",
+    "category": "apple-accessories",
+    "tagline": "",
+    "price": 17600,
+    "image": "/images/products/apple-smart-folio-ipad-air.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-mx-master-4",
+    "name": "Logitech MX Master 4",
+    "category": "mice",
+    "tagline": "Wireless ergonomic mouse",
+    "price": 24500,
+    "image": "/images/products/logitech-mx-master-4.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-mx-master-3s",
+    "name": "Logitech MX Master 3S",
+    "category": "mice",
+    "tagline": "Wireless ergonomic mouse",
+    "price": 19500,
+    "image": "/images/products/logitech-mx-master-3s.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-superlight",
+    "name": "Logitech G Pro X Superlight",
+    "category": "mice",
+    "tagline": "Wireless gaming mouse",
+    "price": 16999,
+    "image": "/images/products/logitech-superlight.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-m575",
+    "name": "Logitech Ergo M575",
+    "category": "mice",
+    "tagline": "Wireless trackball mouse",
+    "price": 10800,
+    "image": "/images/products/logitech-m575.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g502-hero",
+    "name": "Logitech G502 Hero",
+    "category": "mice",
+    "tagline": "Wired gaming mouse",
+    "price": 9990,
+    "image": "/images/products/logitech-g502-hero.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g102",
+    "name": "Logitech G102 Lightsync",
+    "category": "mice",
+    "tagline": "RGB gaming mouse",
+    "price": 3799,
+    "image": "/images/products/logitech-g102.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-m185",
+    "name": "Logitech M185",
+    "category": "mice",
+    "tagline": "Wireless mouse",
+    "price": 2399,
+    "image": "/images/products/logitech-m185.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-m196",
+    "name": "Logitech M196",
+    "category": "mice",
+    "tagline": "Bluetooth mouse",
+    "price": 2350,
+    "image": "/images/products/logitech-m196.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-b175",
+    "name": "Logitech B175",
+    "category": "mice",
+    "tagline": "Wireless mouse",
+    "price": 1549,
+    "image": "/images/products/logitech-b175.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-m90",
+    "name": "Logitech M90",
+    "category": "mice",
+    "tagline": "Wired USB mouse",
+    "price": 825,
+    "image": "/images/products/logitech-m90.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-desk-mat",
+    "name": "Logitech Desk Mat Studio Series",
+    "category": "mousepads",
+    "tagline": "Extended desk mat",
+    "price": 5499,
+    "image": "/images/products/logitech-desk-mat.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g440",
+    "name": "Logitech G440",
+    "category": "mousepads",
+    "tagline": "Hard gaming mouse pad",
+    "price": 3500,
+    "image": "/images/products/logitech-g440.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g240",
+    "name": "Logitech G240",
+    "category": "mousepads",
+    "tagline": "Cloth gaming mouse pad",
+    "price": 3200,
+    "image": "/images/products/logitech-g240.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "razer-goliathus",
+    "name": "Razer Goliathus Extended",
+    "category": "mousepads",
+    "tagline": "Gaming mouse pad",
+    "price": 1599,
+    "image": "/images/products/razer-goliathus.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "fantech-mp452",
+    "name": "Fantech Vigil MP452",
+    "category": "mousepads",
+    "tagline": "Gaming mouse pad",
+    "price": 799,
+    "image": "/images/products/fantech-mp452.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "fantech-mp64xl",
+    "name": "Fantech MP64XL",
+    "category": "mousepads",
+    "tagline": "Extended gaming mouse pad",
+    "price": 780,
+    "image": "/images/products/fantech-mp64xl.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "fantech-mp35",
+    "name": "Fantech Sven MP35 Sakura",
+    "category": "mousepads",
+    "tagline": "Mouse pad",
+    "price": 650,
+    "image": "/images/products/fantech-mp35.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "fantech-mp25",
+    "name": "Fantech Sven MP25",
+    "category": "mousepads",
+    "tagline": "Gaming mouse pad",
+    "price": 399,
+    "image": "/images/products/fantech-mp25.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "havit-mp837",
+    "name": "Havit HV-MP837",
+    "category": "mousepads",
+    "tagline": "Rubber mouse pad",
+    "price": 249,
+    "image": "/images/products/havit-mp837.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-cloth-pad",
+    "name": "Logitech Cloth Mouse Pad",
+    "category": "mousepads",
+    "tagline": "8.5 × 7 inch",
+    "price": 199,
+    "image": "/images/products/logitech-cloth-pad.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-brio-4k",
+    "name": "Logitech Brio 4K",
+    "category": "webcams",
+    "tagline": "4K webcam",
+    "price": 26800,
+    "image": "/images/products/logitech-brio-4k.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-streamcam",
+    "name": "Logitech StreamCam",
+    "category": "webcams",
+    "tagline": "1080p 60fps webcam",
+    "price": 19000,
+    "image": "/images/products/logitech-streamcam.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-c922",
+    "name": "Logitech C922 Pro",
+    "category": "webcams",
+    "tagline": "1080p webcam",
+    "price": 12000,
+    "image": "/images/products/logitech-c922.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-c525",
+    "name": "Logitech C525",
+    "category": "webcams",
+    "tagline": "HD webcam",
+    "price": 9000,
+    "image": "/images/products/logitech-c525.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-c505",
+    "name": "Logitech C505",
+    "category": "webcams",
+    "tagline": "720p webcam",
+    "price": 8500,
+    "image": "/images/products/logitech-c505.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-c310",
+    "name": "Logitech C310",
+    "category": "webcams",
+    "tagline": "720p webcam",
+    "price": 5800,
+    "image": "/images/products/logitech-c310.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-c270",
+    "name": "Logitech C270",
+    "category": "webcams",
+    "tagline": "720p webcam",
+    "price": 2700,
+    "image": "/images/products/logitech-c270.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "fantech-c30-luminous-webcam",
+    "name": "FANTECH C30 Luminous Webcam",
+    "category": "webcams",
+    "tagline": "USB webcam",
+    "price": 4700,
+    "image": "/images/products/fantech-c30-luminous-webcam.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "avermedia-pw515",
+    "name": "AverMedia PW515 Webcam",
+    "category": "webcams",
+    "tagline": "USB webcam",
+    "price": 33150,
+    "image": "/images/products/avermedia-pw515.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "avermedia-pw313",
+    "name": "AverMedia PW313 Webcam",
+    "category": "webcams",
+    "tagline": "USB webcam",
+    "price": 10650,
+    "image": "/images/products/avermedia-pw313.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "asus-vivobook-s14-123",
+    "name": "Asus Vivobook S14",
+    "category": "laptops",
+    "tagline": "Core 5 210H, 16GB RAM, 1TB SSD",
+    "price": 149899,
+    "image": "/images/products/asus-vivobook-s14-123.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hp-pavilion-laptop-14-160",
+    "name": "HP Pavilion Laptop 14",
+    "category": "laptops",
+    "tagline": "Core i7 1255U, 16GB RAM, 512GB SSD",
+    "price": 114999,
+    "image": "/images/products/hp-pavilion-laptop-14-160.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "dell-inspiron-15-3530-2025-164",
+    "name": "Dell Inspiron 15 3530 2025",
+    "category": "laptops",
+    "tagline": "Core i5 1334U, 8GB RAM, 512GB SSD",
+    "price": 94999,
+    "image": "/images/products/dell-inspiron-15-3530-2025-164.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-thinkpad-e14-gen-7-203",
+    "name": "Lenovo Thinkpad E14 Gen 7",
+    "category": "laptops",
+    "tagline": "Core 7 240H, 16GB RAM, 512GB SSD",
+    "price": 204999,
+    "image": "/images/products/lenovo-thinkpad-e14-gen-7-203.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-aspire-go-14-231",
+    "name": "Acer Aspire Go 14",
+    "category": "laptops",
+    "tagline": "Core 5 120U, 8GB RAM, 512GB SSD",
+    "price": 99999,
+    "image": "/images/products/acer-aspire-go-14-231.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-aspire-14-al-257",
+    "name": "Acer Aspire 14 Al",
+    "category": "laptops",
+    "tagline": "Ultra 9 288V, 32GB RAM, 1TB SSD",
+    "price": 183999,
+    "image": "/images/products/acer-aspire-14-al-257.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "asus-vivobook-14-flip-150",
+    "name": "Asus Vivobook 14 Flip",
+    "category": "laptops",
+    "tagline": "Core Ultra 7 355, 16GB RAM, 512GB SSD",
+    "price": 239999,
+    "image": "/images/products/asus-vivobook-14-flip-150.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-loq-15-75",
+    "name": "Lenovo LOQ 15",
+    "category": "laptops",
+    "tagline": "Ryzen 5 7235HS, 16GB RAM, 512GB SSD, RTX 4050",
+    "price": 171999,
+    "image": "/images/products/lenovo-loq-15-75.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-loq-15irx10-2025-65",
+    "name": "Lenovo LOQ 15IRX10 2025",
+    "category": "laptops",
+    "tagline": "Core i7 14700HX, 16GB RAM, 512GB SSD, RTX 5060",
+    "price": 239999,
+    "image": "/images/products/lenovo-loq-15irx10-2025-65.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-loq-essential-15-59",
+    "name": "Lenovo LOQ Essential 15",
+    "category": "laptops",
+    "tagline": "Ryzen 7 170, 16GB RAM, 512GB SSD, RTX 3050",
+    "price": 164999,
+    "image": "/images/products/lenovo-loq-essential-15-59.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hp-victus-15-fa2013-101",
+    "name": "HP Victus 15-FA2013",
+    "category": "laptops",
+    "tagline": "Core i5 13420H, 16GB RAM, 512GB SSD, RTX 3050",
+    "price": 146999,
+    "image": "/images/products/hp-victus-15-fa2013-101.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hp-victus-15-113",
+    "name": "HP Victus 15",
+    "category": "laptops",
+    "tagline": "Ryzen 5 8645HS, 16GB RAM, 512GB SSD, RTX 4050",
+    "price": 159999,
+    "image": "/images/products/hp-victus-15-113.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hp-victus-16-gaming-110",
+    "name": "HP Victus 16 Gaming",
+    "category": "laptops",
+    "tagline": "Ryzen 7 8845HS, 16GB RAM, 512GB SSD, RTX 4070",
+    "price": 239999,
+    "image": "/images/products/hp-victus-16-gaming-110.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-aspire-7-gaming-264",
+    "name": "Acer Aspire 7 Gaming",
+    "category": "laptops",
+    "tagline": "Core i5 13420H, 16GB RAM, RTX 3050",
+    "price": 144999,
+    "image": "/images/products/acer-aspire-7-gaming-264.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-aspire-7-gaming-251",
+    "name": "Acer Aspire 7 Gaming",
+    "category": "laptops",
+    "tagline": "16GB RAM, 512GB SSD, RTX 4050",
+    "price": 170999,
+    "image": "/images/products/acer-aspire-7-gaming-251.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hp-victus-15-96",
+    "name": "HP Victus 15",
+    "category": "laptops",
+    "tagline": "Core i7 13620H, 16GB RAM, 512GB SSD, RTX 4050",
+    "price": 179999,
+    "image": "/images/products/hp-victus-15-96.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-780nc",
+    "name": "JBL Tune 780NC",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 19500,
+    "image": "/images/products/jbl-tune-780nc.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-730bt",
+    "name": "JBL Tune 730BT",
+    "category": "headphones",
+    "tagline": "Wireless over-ear",
+    "price": 11000,
+    "image": "/images/products/jbl-tune-730bt.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-680nc",
+    "name": "JBL Tune 680NC",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, on-ear",
+    "price": 15000,
+    "image": "/images/products/jbl-tune-680nc.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-530bt",
+    "name": "JBL Tune 530BT",
+    "category": "headphones",
+    "tagline": "Wireless on-ear",
+    "price": 9500,
+    "image": "/images/products/jbl-tune-530bt.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-monitor-iii-a-n-c",
+    "name": "Marshall Monitor III A.N.C.",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 44500,
+    "image": "/images/products/marshall-monitor-iii-a-n-c.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "beats-studio-pro",
+    "name": "Beats Studio Pro",
+    "category": "headphones",
+    "tagline": "Wireless over-ear",
+    "price": 45000,
+    "image": "/images/products/beats-studio-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-buds-2",
+    "name": "JBL Tune Buds 2",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 13000,
+    "image": "/images/products/jbl-tune-buds-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-wave-buds-2",
+    "name": "JBL Wave Buds 2",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 8900,
+    "image": "/images/products/jbl-wave-buds-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-beam-2",
+    "name": "JBL Tune Beam 2",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 15000,
+    "image": "/images/products/jbl-tune-beam-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-tune-flex-2",
+    "name": "JBL Tune Flex 2",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 16500,
+    "image": "/images/products/jbl-tune-flex-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-wave-beam-2",
+    "name": "JBL Wave Beam 2",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 11500,
+    "image": "/images/products/jbl-wave-beam-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-minor-iv",
+    "name": "Marshall Minor IV",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 19500,
+    "image": "/images/products/marshall-minor-iv.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-go-5",
+    "name": "JBL Go 5",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 9000,
+    "image": "/images/products/jbl-go-5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-clip-5",
+    "name": "JBL Clip 5",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 11000,
+    "image": "/images/products/jbl-clip-5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-grip",
+    "name": "JBL Grip",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 16900,
+    "image": "/images/products/jbl-grip.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-xtreme-5",
+    "name": "JBL Xtreme 5",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 55000,
+    "image": "/images/products/jbl-xtreme-5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-boombox-4",
+    "name": "JBL Boombox 4",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 97000,
+    "image": "/images/products/jbl-boombox-4.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-willen-ii",
+    "name": "Marshall Willen II",
+    "category": "speakers",
+    "tagline": "Bluetooth speaker",
+    "price": 19900,
+    "image": "/images/products/marshall-willen-ii.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-middleton-ii",
+    "name": "Marshall Middleton II",
+    "category": "speakers",
+    "tagline": "Bluetooth speaker",
+    "price": 49900,
+    "image": "/images/products/marshall-middleton-ii.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-stockwell-iii",
+    "name": "Marshall Stockwell III",
+    "category": "speakers",
+    "tagline": "Bluetooth speaker",
+    "price": 42500,
+    "image": "/images/products/marshall-stockwell-iii.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-kilburn-iii",
+    "name": "Marshall Kilburn III",
+    "category": "speakers",
+    "tagline": "Bluetooth speaker",
+    "price": 58000,
+    "image": "/images/products/marshall-kilburn-iii.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hifuture-aura-2",
+    "name": "HiFuture Aura 2",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 12750,
+    "image": "/images/products/hifuture-aura-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "hifuture-vela",
+    "name": "HiFuture Vela",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 16900,
+    "image": "/images/products/hifuture-vela.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-pop-3r",
+    "name": "Amazfit Pop 3R",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 7500,
+    "image": "/images/products/amazfit-pop-3r.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-gtr-2",
+    "name": "Amazfit GTR 2",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 19900,
+    "image": "/images/products/amazfit-gtr-2.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-gtr-3",
+    "name": "Amazfit GTR 3",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 21999,
+    "image": "/images/products/amazfit-gtr-3.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-gts-3",
+    "name": "Amazfit GTS 3",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 21999,
+    "image": "/images/products/amazfit-gts-3.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-gtr-3-pro",
+    "name": "Amazfit GTR 3 Pro",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 26999,
+    "image": "/images/products/amazfit-gtr-3-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "amazfit-active-3-premium",
+    "name": "Amazfit Active 3 Premium",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 30000,
+    "image": "/images/products/amazfit-active-3-premium.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "samsung-galaxy-watch4-classic",
+    "name": "Samsung Galaxy Watch4 Classic",
+    "category": "smartwatches",
+    "tagline": "Smartwatch",
+    "price": 17499,
+    "image": "/images/products/samsung-galaxy-watch4-classic.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g512-carbon",
+    "name": "Logitech G512 Carbon",
+    "category": "keyboards",
+    "tagline": "RGB mechanical gaming keyboard",
+    "price": 15500,
+    "image": "/images/products/logitech-g512-carbon.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g413",
+    "name": "Logitech G413",
+    "category": "keyboards",
+    "tagline": "Mechanical backlit gaming keyboard",
+    "price": 11500,
+    "image": "/images/products/logitech-g413.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-g213",
+    "name": "Logitech G213",
+    "category": "keyboards",
+    "tagline": "RGB gaming keyboard",
+    "price": 8300,
+    "image": "/images/products/logitech-g213.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-k400-plus",
+    "name": "Logitech K400 Plus",
+    "category": "keyboards",
+    "tagline": "Wireless touch keyboard",
+    "price": 6400,
+    "image": "/images/products/logitech-k400-plus.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-mk240-nano",
+    "name": "Logitech MK240 Nano",
+    "category": "keyboards",
+    "tagline": "Wireless keyboard and mouse set",
+    "price": 4800,
+    "image": "/images/products/logitech-mk240-nano.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "redragon-k725-pro",
+    "name": "Redragon K725 Pro",
+    "category": "keyboards",
+    "tagline": "Mechanical keyboard",
+    "price": 13500,
+    "image": "/images/products/redragon-k725-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "redragon-k616-fizz-pro",
+    "name": "Redragon K616 Fizz Pro",
+    "category": "keyboards",
+    "tagline": "Mechanical gaming keyboard",
+    "price": 6700,
+    "image": "/images/products/redragon-k616-fizz-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "redragon-k617-fizz",
+    "name": "Redragon K617 Fizz",
+    "category": "keyboards",
+    "tagline": "60% wired gaming keyboard",
+    "price": 5100,
+    "image": "/images/products/redragon-k617-fizz.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-nitro-okr258",
+    "name": "Acer Nitro OKR258",
+    "category": "keyboards",
+    "tagline": "Tri-mode mechanical keyboard",
+    "price": 7200,
+    "image": "/images/products/acer-nitro-okr258.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "ps5-digital",
+    "name": "Sony PlayStation 5 Digital Edition",
+    "category": "console",
+    "tagline": "Console without disc drive",
+    "price": 90000,
+    "image": "/images/products/ps5-digital.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "ps5-fat-disc",
+    "name": "Sony PlayStation 5 (original “fat” model)",
+    "category": "console",
+    "tagline": "Disc Edition console",
+    "price": 105000,
+    "image": "/images/products/ps5-fat-disc.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "ps5-pro",
+    "name": "Sony PlayStation 5 Pro",
+    "category": "console",
+    "tagline": "2TB console",
+    "price": 135000,
+    "image": "/images/products/ps5-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "ps5-god-of-war",
+    "name": "PlayStation 5 God of War Ragnarök Bundle",
+    "category": "console",
+    "tagline": "Console and game bundle",
+    "price": 94800,
+    "image": "/images/products/ps5-god-of-war.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "xbox-series-x",
+    "name": "Microsoft Xbox Series X",
+    "category": "console",
+    "tagline": "1TB console",
+    "price": 99999,
+    "image": "/images/products/xbox-series-x.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "xbox-series-s",
+    "name": "Microsoft Xbox Series S",
+    "category": "console",
+    "tagline": "512GB console",
+    "price": 58999,
+    "image": "/images/products/xbox-series-s.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "switch-oled",
+    "name": "Nintendo Switch OLED",
+    "category": "console",
+    "tagline": "Hybrid game console",
+    "price": 49999,
+    "image": "/images/products/switch-oled.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "rog-xbox-ally-x",
+    "name": "ASUS ROG Xbox Ally X",
+    "category": "console",
+    "tagline": "Handheld gaming console",
+    "price": 168900,
+    "image": "/images/products/rog-xbox-ally-x.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-legion-go",
+    "name": "Lenovo Legion Go",
+    "category": "console",
+    "tagline": "Handheld gaming console",
+    "price": 119000,
+    "image": "/images/products/lenovo-legion-go.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "quest-3s-strap-128",
+    "name": "Meta Quest 3S with Elite Strap (128GB)",
+    "category": "console",
+    "tagline": "Standalone VR headset",
+    "price": 84800,
+    "image": "/images/products/quest-3s-strap-128.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "quest-3-512",
+    "name": "Meta Quest 3 (512GB)",
+    "category": "console",
+    "tagline": "Standalone VR headset",
+    "price": 134800,
+    "image": "/images/products/quest-3-512.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "quest-pro",
+    "name": "Meta Quest Pro",
+    "category": "console",
+    "tagline": "Standalone VR headset",
+    "price": 198800,
+    "image": "/images/products/quest-pro.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "dell-xps-13-9350",
+    "name": "Dell XPS 13 9350",
+    "category": "laptops",
+    "tagline": "Core Ultra 7 256V, 16GB, 512GB",
+    "price": 239999,
+    "image": "/images/products/dell-xps-13-9350.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "asus-zenbook-14",
+    "name": "ASUS Zenbook 14 (UX3405CA)",
+    "category": "laptops",
+    "tagline": "Core Ultra 7 255H, 16GB, 512GB",
+    "price": 165000,
+    "image": "/images/products/asus-zenbook-14.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "acer-swift-go-14",
+    "name": "Acer Swift Go 14",
+    "category": "laptops",
+    "tagline": "Core Ultra 5 225H, 16GB, 512GB",
+    "price": 144999,
+    "image": "/images/products/acer-swift-go-14.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "lenovo-ideapad-slim-3i",
+    "name": "Lenovo IdeaPad Slim 3i 14",
+    "category": "laptops",
+    "tagline": "Core i5-13420H, 16GB, 512GB",
+    "price": 102999,
+    "image": "/images/products/lenovo-ideapad-slim-3i.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "asus-tuf-a15",
+    "name": "ASUS TUF Gaming A15",
+    "category": "laptops",
+    "tagline": "Gaming laptop, RTX 3050",
+    "price": 151999,
+    "image": "/images/products/asus-tuf-a15.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "acer-nitro-v15",
+    "name": "Acer Nitro V 15",
+    "category": "laptops",
+    "tagline": "Core i5-13420H, RTX 3050",
+    "price": 114999,
+    "image": "/images/products/acer-nitro-v15.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "sony-wh-1000xm6",
+    "name": "Sony WH-1000XM6",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 88999,
+    "image": "/images/products/sony-wh-1000xm6.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "sony-wh-ch720n",
+    "name": "Sony WH-CH720N",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 27000,
+    "image": "/images/products/sony-wh-ch720n.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-live-770nc",
+    "name": "JBL Live 770NC",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 23750,
+    "image": "/images/products/jbl-live-770nc.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "marshall-major-v",
+    "name": "Marshall Major V",
+    "category": "headphones",
+    "tagline": "Wireless on-ear",
+    "price": 22500,
+    "image": "/images/products/marshall-major-v.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "jbl-tune-770nc",
+    "name": "JBL Tune 770NC",
+    "category": "headphones",
+    "tagline": "Wireless noise cancelling, over-ear",
+    "price": 14500,
+    "image": "/images/products/jbl-tune-770nc.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "jbl-tune-520bt",
+    "name": "JBL Tune 520BT",
+    "category": "headphones",
+    "tagline": "Wireless on-ear",
+    "price": 8300,
+    "image": "/images/products/jbl-tune-520bt.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "sony-wf-1000xm6",
+    "name": "Sony WF-1000XM6",
+    "category": "earbuds",
+    "tagline": "Noise cancelling earbuds",
+    "price": 64999,
+    "image": "/images/products/sony-wf-1000xm6.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "sony-wf-1000xm5",
+    "name": "Sony WF-1000XM5",
+    "category": "earbuds",
+    "tagline": "Noise cancelling earbuds",
+    "price": 50000,
+    "image": "/images/products/sony-wf-1000xm5.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "galaxy-buds4-pro",
+    "name": "Samsung Galaxy Buds4 Pro",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 35799,
+    "image": "/images/products/galaxy-buds4-pro.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "galaxy-buds4",
+    "name": "Samsung Galaxy Buds4",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 26099,
+    "image": "/images/products/galaxy-buds4.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "galaxy-buds3",
+    "name": "Samsung Galaxy Buds3",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 22999,
+    "image": "/images/products/galaxy-buds3.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "nothing-ear-a",
+    "name": "Nothing Ear (a)",
+    "category": "earbuds",
+    "tagline": "True wireless earbuds",
+    "price": 14999,
+    "image": "/images/products/nothing-ear-a.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "galaxy-watch9",
+    "name": "Samsung Galaxy Watch9",
+    "category": "smartwatches",
+    "tagline": "Wear OS smartwatch",
+    "price": 66499,
+    "image": "/images/products/galaxy-watch9.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "galaxy-watch8",
+    "name": "Samsung Galaxy Watch8",
+    "category": "smartwatches",
+    "tagline": "Wear OS smartwatch",
+    "price": 61999,
+    "image": "/images/products/galaxy-watch8.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "galaxy-watch8-classic",
+    "name": "Samsung Galaxy Watch8 Classic",
+    "category": "smartwatches",
+    "tagline": "Wear OS smartwatch",
+    "price": 82999,
+    "image": "/images/products/galaxy-watch8-classic.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "jbl-flip-7",
+    "name": "JBL Flip 7",
+    "category": "speakers",
+    "tagline": "Portable Bluetooth speaker",
+    "price": 22499,
+    "image": "/images/products/jbl-flip-7.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "jbl-charge-6",
+    "name": "JBL Charge 6",
+    "category": "speakers",
+    "tagline": "Portable speaker with power bank",
+    "price": 29499,
+    "image": "/images/products/jbl-charge-6.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "marshall-emberton-3",
+    "name": "Marshall Emberton III",
+    "category": "speakers",
+    "tagline": "Portable stereo speaker",
+    "price": 29900,
+    "image": "/images/products/marshall-emberton-3.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-k380",
+    "name": "Logitech K380",
+    "category": "keyboards",
+    "tagline": "Multi-device Bluetooth keyboard",
+    "price": 6900,
+    "image": "/images/products/logitech-k380.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "logitech-mx-keys-s",
+    "name": "Logitech MX Keys S",
+    "category": "keyboards",
+    "tagline": "Illuminated wireless keyboard",
+    "price": 21500,
+    "image": "/images/products/logitech-mx-keys-s.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "logitech-mx-keys-s-combo",
+    "name": "Logitech MX Keys S Combo",
+    "category": "keyboards",
+    "tagline": "Wireless keyboard and mouse set",
+    "price": 39999,
+    "image": "/images/products/logitech-mx-keys-s-combo.png",
+    "caption": null,
+    "popular": false
+  },
+  {
+    "id": "ps5-slim-disc",
+    "name": "Sony PlayStation 5 Slim",
+    "category": "console",
+    "tagline": "Disc Edition console",
+    "price": 95000,
+    "image": "/images/products/ps5-slim-disc.png",
+    "caption": "Pictured: Disc and Digital editions",
+    "popular": true
+  },
+  {
+    "id": "nintendo-switch-2",
+    "name": "Nintendo Switch 2",
+    "category": "console",
+    "tagline": "Hybrid game console",
+    "price": 79999,
+    "image": "/images/products/nintendo-switch-2.png",
+    "caption": null,
+    "popular": true
+  },
+  {
+    "id": "meta-quest-3s",
+    "name": "Meta Quest 3S",
+    "category": "console",
+    "tagline": "Standalone VR headset, 128GB",
+    "price": 69999,
+    "image": "/images/products/meta-quest-3s.png",
+    "caption": null,
+    "popular": false
+  }
+]

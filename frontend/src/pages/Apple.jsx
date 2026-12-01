@@ -1,6 +1,6 @@
 import PageLayout from '../components/PageLayout'
 import ProductTabs from '../components/ProductTabs'
-import { products } from '../data'
+import { products } from '../catalog'
 import { byIds } from '../productGroups'
 
 export default function Apple({ onAdd }) {

@@ -1,4 +1,5 @@
-import { isApple, products } from './data'
+import { products } from './catalog'
+import { isApple } from './data'
 
 // Apple products are left out: they belong to the Apple page.
 export const inCategory = (...categories) => products.filter((product) => categories.includes(product.category) && !isApple(product))

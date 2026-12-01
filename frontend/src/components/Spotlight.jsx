@@ -1,5 +1,6 @@
 import { BatteryCharging, Bluetooth, Plus, Waves } from 'lucide-react'
-import { formatPrice, products } from '../data'
+import { products } from '../catalog'
+import { formatPrice } from '../data'
 import Reveal from './Reveal'
 
 const features = [
@@ -8,9 +9,10 @@ const features = [
   { icon: Bluetooth, title: 'Wireless freedom', text: 'Pair with your phone or laptop in seconds.' },
 ]
 
-const spotlight = products.find((product) => product.id === 'sony-wh-1000xm6')
-
 export default function Spotlight({ onAdd }) {
+  const spotlight = products.find((product) => product.id === 'sony-wh-1000xm6')
+  if (!spotlight) return null
+
   return (
     <section id="spotlight" className="wrap py-24 sm:py-32">
       <div className="grid overflow-hidden rounded-[2.5rem] border border-white/10 bg-panel lg:grid-cols-2">

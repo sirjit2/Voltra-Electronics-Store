@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
-import { popularProducts, priceNote } from "../data";
+import { popularProducts } from "../catalog";
+import { priceNote } from "../data";
 import ProductGrid from "./ProductGrid";
 import Reveal from "./Reveal";
 
