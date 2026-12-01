@@ -18,7 +18,7 @@ export default function ProductGrid({ items, onAdd }) {
                 {categories.find((category) => category.slug === product.category).name}
               </p>
               <h3 className="mt-1.5 text-lg font-semibold">{product.name}</h3>
-              <p className="mt-1 text-sm text-ink/55">{product.tagline}</p>
+              {product.tagline && <p className="mt-1 text-sm text-ink/55">{product.tagline}</p>}
               <div className="mt-auto flex items-end justify-between gap-3 pt-5">
                 <p className="font-display text-lg font-bold">{formatPrice(product.price)}</p>
                 <button onClick={() => onAdd(product.id)} aria-label={`Add ${product.name} to cart`} className="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-white transition hover:bg-neutral-700 active:scale-90">

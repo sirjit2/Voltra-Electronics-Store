@@ -25,7 +25,7 @@ export default function Footer() {
           <nav className="grid grid-cols-2 content-start gap-x-6 gap-y-3 text-sm text-white/60">
             <p className="col-span-2 font-bold text-white">Explore</p>
             <Link to="/popular" className="hover:text-white">Popular picks</Link>
-            {categories.map((category) => (
+            {categories.filter((category) => !category.hideTile).map((category) => (
               <Link key={category.slug} to={`/${category.slug}`} className="hover:text-white">{category.name}</Link>
             ))}
           </nav>

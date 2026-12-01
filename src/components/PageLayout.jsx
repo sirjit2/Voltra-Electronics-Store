@@ -1,12 +1,11 @@
 import { priceNote } from '../data'
 
 // Shared by the inner pages: a white banner with a product line-up, then grey sections.
-export default function PageLayout({ title, text, showcase = [], note = priceNote, children }) {
+export default function PageLayout({ title, showcase = [], note = priceNote, children }) {
   return (
     <div className="bg-white text-ink">
       <div className="wrap pt-32 pb-10 text-center sm:pt-40">
         <h1 className="text-5xl font-semibold sm:text-8xl">{title}</h1>
-        <p className="mx-auto mt-4 max-w-md text-lg text-ink/60">{text}</p>
         {showcase.length > 0 && (
           <div className="mx-auto mt-10 grid max-w-4xl grid-cols-3 items-center gap-4">
             {showcase.map((product) => (

@@ -6,7 +6,7 @@ import Footer from './components/Footer'
 import Header from './components/Header'
 import ScrollManager from './components/ScrollManager'
 import Credits from './pages/Credits'
-import Gaming from './pages/Gaming'
+import Console from './pages/Console'
 import Accessories from './pages/Accessories'
 import Audio from './pages/Audio'
 import Apple from './pages/Apple'
@@ -41,7 +41,7 @@ export default function App() {
             <Route path="/apple" element={<Apple onAdd={add} />} />
             <Route path="/audio" element={<Audio onAdd={add} />} />
             <Route path="/accessories" element={<Accessories onAdd={add} />} />
-            <Route path="/gaming" element={<Gaming onAdd={add} />} />
+            <Route path="/console" element={<Console onAdd={add} />} />
             <Route path="/:slug" element={<Listing onAdd={add} />} />
             <Route path="*" element={<Home onAdd={add} />} />
           </Routes>

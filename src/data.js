@@ -1,3 +1,5 @@
+import { apple } from "./appleProducts";
+import { more } from "./moreProducts";
 import { photos } from "./photos";
 
 // All store content lives here. Replace the sample contact details before launch.
@@ -24,6 +26,16 @@ export const categories = [
     image: "/images/laptop-desk.jpg",
     span: "lg:col-span-7",
   },
+  {
+    slug: "iphones",
+    name: "iPhones",
+    blurb: "Apple smartphones",
+    // Listed in the footer and on the Apple page, without a home page tile.
+    hideTile: true,
+  },
+  { slug: "desktops", name: "Desktops", blurb: "Mac mini and Mac Studio", hideTile: true },
+  { slug: "ipads", name: "iPads", blurb: "Apple tablets", hideTile: true },
+  { slug: "apple-accessories", name: "Apple accessories", blurb: "Cases, chargers, keyboards and bands", hideTile: true },
   {
     slug: "headphones",
     name: "Headphones",
@@ -60,13 +72,15 @@ export const categories = [
     span: "lg:col-span-6",
   },
   {
-    slug: "gaming",
-    name: "Gaming",
+    slug: "console",
+    name: "Console",
     blurb: "Consoles and VR headsets",
     image: "/images/setup.jpg",
     span: "lg:col-span-6",
   },
 ];
+
+const popularApple = ["macbook-air-13-m5","apple-airpods-pro-3","apple-watch-series-11","apple-watch-se-3"];
 
 // Product photos are listed in photos.js.
 const item =
@@ -88,22 +102,16 @@ const earbud = item("earbuds");
 const watch = item("smartwatches");
 const speaker = item("speakers");
 const keyboard = item("keyboards");
-const gaming = item("gaming");
+const consoleItem = item("console");
+
+// The Apple range is listed in appleProducts.js.
+const appleProducts = apple.map(([category, id, name, tagline, price]) =>
+  item(category)(id, name, tagline, price, popularApple.includes(id)),
+);
 
 export const products = [
-  laptop(
-    "macbook-air-13-m5",
-    "Apple MacBook Air 13-inch (M5)",
-    "16GB RAM, 512GB SSD",
-    210500,
-    true,
-  ),
-  laptop(
-    "macbook-air-15-m5",
-    "Apple MacBook Air 15-inch (M5)",
-    "16GB RAM, 512GB SSD",
-    248500,
-  ),
+  ...appleProducts,
+  ...more.map(([category, id, name, tagline, price]) => item(category)(id, name, tagline, price)),
   laptop(
     "dell-xps-13-9350",
     "Dell XPS 13 9350",
@@ -150,12 +158,6 @@ export const products = [
     true,
   ),
   headphone(
-    "apple-airpods-max-2",
-    "Apple AirPods Max 2",
-    "Wireless noise cancelling, over-ear",
-    123500,
-  ),
-  headphone(
     "sony-wh-ch720n",
     "Sony WH-CH720N",
     "Wireless noise cancelling, over-ear",
@@ -183,13 +185,6 @@ export const products = [
   ),
   headphone("jbl-tune-520bt", "JBL Tune 520BT", "Wireless on-ear", 8300),
 
-  earbud(
-    "apple-airpods-pro-3",
-    "Apple AirPods Pro 3",
-    "Active noise cancellation",
-    47999,
-    true,
-  ),
   earbud(
     "sony-wf-1000xm6",
     "Sony WF-1000XM6",
@@ -223,14 +218,6 @@ export const products = [
   ),
   earbud("nothing-ear-a", "Nothing Ear (a)", "True wireless earbuds", 14999),
 
-  watch(
-    "apple-watch-series-11",
-    "Apple Watch Series 11",
-    "42mm case",
-    76000,
-    true,
-  ),
-  watch("apple-watch-se-3", "Apple Watch SE 3", "40mm case", 52500, true),
   watch("galaxy-watch9", "Samsung Galaxy Watch9", "Wear OS smartwatch", 66499),
   watch("galaxy-watch8", "Samsung Galaxy Watch8", "Wear OS smartwatch", 61999),
   watch(
@@ -281,21 +268,21 @@ export const products = [
     39999,
   ),
 
-  gaming(
+  consoleItem(
     "ps5-slim-disc",
     "Sony PlayStation 5 Slim",
     "Disc Edition console",
     95000,
     true,
   ),
-  gaming(
+  consoleItem(
     "nintendo-switch-2",
     "Nintendo Switch 2",
     "Hybrid game console",
     79999,
     true,
   ),
-  gaming(
+  consoleItem(
     "meta-quest-3s",
     "Meta Quest 3S",
     "Standalone VR headset, 128GB",
@@ -303,4 +290,9 @@ export const products = [
   ),
 ];
 
-export const popularProducts = products.filter((product) => product.popular);
+// Apple products appear on the Apple page only.
+export const isApple = (product) => product.name.startsWith("Apple ");
+
+export const popularProducts = products.filter(
+  (product) => product.popular && !isApple(product),
+);

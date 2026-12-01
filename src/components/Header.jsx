@@ -8,7 +8,7 @@ const links = [
   ['Apple', '/apple'],
   ['Audio', '/audio'],
   ['Accessories', '/accessories'],
-  ['Gaming', '/gaming'],
+  ['Console', '/console'],
   ['Contact', { hash: '#contact' }], // the footer is on every page
 ]
 

@@ -1,16 +1,22 @@
 import PageLayout from '../components/PageLayout'
-import ProductSection from '../components/ProductSection'
-import { popularProducts } from '../data'
+import ProductTabs from '../components/ProductTabs'
+import { categories, popularProducts } from '../data'
 import { byIds } from '../productGroups'
 
 export default function Popular({ onAdd }) {
+  const tabs = [
+    { label: 'All', items: popularProducts },
+    ...categories
+      .map((category) => ({ label: category.name, items: popularProducts.filter((product) => product.category === category.slug) }))
+      .filter((tab) => tab.items.length > 0),
+  ]
+
   return (
     <PageLayout
       title="Popular picks"
-      text="Favourites from across the store."
-      showcase={byIds('sony-wh-1000xm6', 'asus-zenbook-14', 'apple-watch-se-3')}
+      showcase={byIds('sony-wh-1000xm6', 'asus-zenbook-14', 'galaxy-watch9')}
     >
-      <ProductSection title="All picks" items={popularProducts} onAdd={onAdd} />
+      <ProductTabs tabs={tabs} onAdd={onAdd} />
     </PageLayout>
   )
 }

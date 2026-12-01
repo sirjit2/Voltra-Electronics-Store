@@ -14,7 +14,7 @@ export default function Categories() {
       </Reveal>
 
       <div className="mt-12 grid gap-5 lg:grid-cols-12">
-        {categories.map((category, index) => (
+        {categories.filter((category) => !category.hideTile).map((category, index) => (
           <Reveal key={category.name} className={category.span} delay={(index % 3) * 0.1}>
             <Link to={`/${category.slug}`} className="group relative block h-80 overflow-hidden rounded-[2rem] bg-panel sm:h-[26rem]">
               <img src={category.image} alt="" loading="lazy" className="size-full object-cover transition duration-700 group-hover:scale-105" />
