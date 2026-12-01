@@ -31,7 +31,13 @@ Open the local URL shown in the terminal (usually http://localhost:5173/).
 
 ## Editing store content
 
-Store details, products and categories are in `src/data.js`. The contact details there are sample values, so replace them before launch. Check product prices regularly, and replace the illustrative photos with real product photos.
+Store details, products and categories are in `src/data.js`. The contact details there are sample values, so replace them before launch. Check product prices regularly.
+
+## Product photos
+
+Photos live in `public/images/products/` and are listed in `src/photos.js`. Products without an entry show "Photo coming soon". Sources appear on the `/credits` page.
+
+This is a portfolio project, not a real shop. Some images belong to the product brands and retailers; replace them with licensed images before any commercial use.
 
 ## Deploying
 

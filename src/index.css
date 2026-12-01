@@ -6,7 +6,7 @@
   --color-ink: #07080c;
   --color-panel: #10121a;
   --color-volt: #c6f94a;
-  --color-paper: #f4f4ef;
+  --color-paper: #f4f4f5;
 }
 
 @layer base {
@@ -25,7 +25,7 @@
     cursor: pointer;
   }
   :focus-visible {
-    outline: 2px solid var(--color-volt);
+    outline: 2px solid currentColor;
     outline-offset: 3px;
   }
 }

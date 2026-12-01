@@ -7,7 +7,7 @@ export default function Categories() {
   return (
     <section id="categories" className="wrap py-24 sm:py-32">
       <Reveal>
-        <p className="text-xs font-bold tracking-[0.2em] text-volt uppercase">Shop by category</p>
+        <p className="text-xs font-bold tracking-[0.2em] text-white/60 uppercase">Shop by category</p>
         <h2 className="mt-4 max-w-2xl text-4xl leading-[1.05] font-semibold sm:text-6xl">
           Find your next <span className="text-white/40">favourite device.</span>
         </h2>
@@ -24,7 +24,7 @@ export default function Categories() {
                   <h3 className="text-3xl font-semibold">{category.name}</h3>
                   <p className="mt-1 text-sm text-white/70">{category.blurb}</p>
                 </div>
-                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:bg-volt group-hover:text-ink">
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-white/15 backdrop-blur transition group-hover:bg-white group-hover:text-ink">
                   <ArrowUpRight className="size-5" />
                 </span>
               </div>

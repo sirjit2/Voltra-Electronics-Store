@@ -18,14 +18,14 @@ export default function Spotlight({ onAdd }) {
           <img src="/images/headphones-studio.jpg" alt="Black wireless over-ear headphones" loading="lazy" className="absolute inset-0 size-full object-cover object-[50%_65%]" />
         </div>
         <Reveal className="p-8 sm:p-14">
-          <p className="text-xs font-bold tracking-[0.2em] text-volt uppercase">In the spotlight</p>
+          <p className="text-xs font-bold tracking-[0.2em] text-white/60 uppercase">In the spotlight</p>
           <h2 className="mt-4 text-4xl leading-[1.05] font-semibold sm:text-5xl">
             Silence the noise. <span className="text-white/40">Keep the music.</span>
           </h2>
           <ul className="mt-10 space-y-6">
             {features.map(({ icon: Icon, title, text }) => (
               <li key={title} className="flex gap-4">
-                <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-white/5 text-volt">
+                <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-white/5 text-white">
                   <Icon className="size-5" />
                 </span>
                 <div>
@@ -40,7 +40,7 @@ export default function Spotlight({ onAdd }) {
               <p className="text-sm text-white/50">{spotlight.name}</p>
               <p className="font-display text-3xl font-bold">{formatPrice(spotlight.price)}</p>
             </div>
-            <button onClick={() => onAdd(spotlight.id)} className="inline-flex items-center gap-2 rounded-full bg-volt px-7 py-4 font-bold text-ink transition hover:shadow-[0_0_40px] hover:shadow-volt/40">
+            <button onClick={() => onAdd(spotlight.id)} className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-ink transition hover:shadow-[0_0_40px] hover:shadow-white/30">
               <Plus className="size-4" /> Add to cart
             </button>
           </div>

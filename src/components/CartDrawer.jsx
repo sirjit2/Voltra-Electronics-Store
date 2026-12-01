@@ -1,6 +1,7 @@
 import { Minus, Plus, X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { formatPrice, store } from '../data'
+import ProductImage from './ProductImage'
 
 export default function CartDrawer({ open, onClose, cart }) {
   const ref = useRef(null)
@@ -35,7 +36,7 @@ export default function CartDrawer({ open, onClose, cart }) {
           {cart.lines.length === 0 && <p className="py-20 text-center text-ink/50">Your cart is empty.</p>}
           {cart.lines.map(({ product, quantity }) => (
             <div key={product.id} className="flex gap-4 rounded-2xl bg-white p-3">
-              <img src={product.image} alt="" className="size-20 rounded-xl object-cover" />
+              <ProductImage product={product} compact className="size-20 shrink-0 rounded-xl border border-black/5 bg-white p-1" />
               <div className="flex flex-1 flex-col justify-between">
                 <div>
                   <p className="font-bold">{product.name}</p>
@@ -57,7 +58,7 @@ export default function CartDrawer({ open, onClose, cart }) {
               <span>Total</span>
               <span>{formatPrice(cart.total)}</span>
             </div>
-            <a href={mail} className="mt-4 block rounded-full bg-ink py-4 text-center font-bold text-white transition hover:bg-violet-700">Order by email</a>
+            <a href={mail} className="mt-4 block rounded-full bg-ink py-4 text-center font-bold text-white transition hover:bg-neutral-700">Order by email</a>
           </div>
         )}
       </div>
