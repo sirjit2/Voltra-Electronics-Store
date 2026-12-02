@@ -1,12 +1,19 @@
 import { Plus } from 'lucide-react'
+import { useState } from 'react'
 import { categories, formatPrice } from '../data'
+import { sortProducts } from '../sortProducts'
 import ProductImage from './ProductImage'
 import Reveal from './Reveal'
+import SortMenu from './SortMenu'
 
 export default function ProductGrid({ items, onAdd }) {
+  const [sort, setSort] = useState('featured')
+
   return (
-    <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {items.map((product, index) => (
+    <div className="mt-8 text-ink">
+      {items.length > 1 && <SortMenu value={sort} onChange={setSort} />}
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {sortProducts(items, sort).map((product, index) => (
         <Reveal key={product.id} delay={(index % 4) * 0.07}>
           <article className="group flex h-full flex-col rounded-[1.75rem] bg-white p-3 transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-black/10">
             <div className="overflow-hidden rounded-[1.25rem] bg-white">
@@ -29,6 +36,7 @@ export default function ProductGrid({ items, onAdd }) {
           </article>
         </Reveal>
       ))}
+      </div>
     </div>
   )
 }

@@ -16,7 +16,7 @@ export default function ProductTabs({ tabs, onAdd }) {
             </button>
           ))}
         </div>
-        <ProductGrid key={label} items={items} onAdd={onAdd} />
+        <ProductGrid items={items} onAdd={onAdd} />
       </div>
     </section>
   )
