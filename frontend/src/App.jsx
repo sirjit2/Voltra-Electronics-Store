@@ -12,6 +12,7 @@ import Audio from './pages/Audio'
 import Apple from './pages/Apple'
 import Laptops from './pages/Laptops'
 import Popular from './pages/Popular'
+import Search from './pages/Search'
 import Home from './pages/Home'
 import Listing from './pages/Listing'
 import { useCart } from './useCart'
@@ -29,13 +30,14 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <ScrollManager />
-      <Header count={cart.count} onCart={() => setCartOpen(true)} />
+      <Header count={cart.count} onCart={() => setCartOpen(true)} onAdd={add} />
       {/* A new key per page makes each page and its footer fade in. */}
       <motion.div key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4, ease: 'easeOut' }}>
         <main className="min-h-screen">
           <Routes>
             <Route path="/" element={<Home onAdd={add} />} />
             <Route path="/credits" element={<Credits />} />
+            <Route path="/search" element={<Search onAdd={add} />} />
             <Route path="/popular" element={<Popular onAdd={add} />} />
             <Route path="/laptops" element={<Laptops onAdd={add} />} />
             <Route path="/apple" element={<Apple onAdd={add} />} />
