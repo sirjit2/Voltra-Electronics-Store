@@ -16,5 +16,7 @@ CREATE TABLE IF NOT EXISTS products (
 -- Added later; these lines also upgrade an existing table.
 ALTER TABLE products ADD COLUMN IF NOT EXISTS caption TEXT;
 ALTER TABLE products ADD COLUMN IF NOT EXISTS position INTEGER NOT NULL DEFAULT 0;
+-- The versions of a model (storage, size, ...), each with its price and colours.
+ALTER TABLE products ADD COLUMN IF NOT EXISTS variants JSON NOT NULL DEFAULT '[]';
 
 CREATE INDEX IF NOT EXISTS products_category_index ON products (category);

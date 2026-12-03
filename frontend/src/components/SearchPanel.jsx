@@ -5,6 +5,7 @@ import { Link, useNavigate } from 'react-router'
 import { products } from '../catalog'
 import { formatPrice } from '../data'
 import { searchProducts } from '../searchProducts'
+import { hasChoices, hasPriceRange, quickKey } from '../variants'
 import ProductImage from './ProductImage'
 
 const preview = 5
@@ -109,22 +110,23 @@ export default function SearchPanel({ onClose, onAdd }) {
               <ul className="mt-2">
                 {results.slice(0, preview).map((product, index) => (
                   <motion.li key={product.id} {...row(index)} className="group flex items-center gap-3">
-                    <Link to={`/search?q=${encodeURIComponent(product.name)}`} onClick={onClose} className="flex min-w-0 flex-1 items-center gap-4 py-1.5">
+                    <Link to={`/product/${product.id}`} onClick={onClose} className="flex min-w-0 flex-1 items-center gap-4 py-1.5">
                       <span className="shrink-0 rounded-xl bg-white p-1">
                         <ProductImage product={product} compact className="size-11" />
                       </span>
                       <span className="min-w-0 transition-transform duration-300 group-hover:translate-x-1">
                         <span className="block truncate text-sm font-bold">{product.name}</span>
-                        <span className="block text-sm text-white/55">{formatPrice(product.price)}</span>
+                        <span className="block text-sm text-white/55">{hasPriceRange(product) && 'From '}{formatPrice(product.price)}</span>
                       </span>
                     </Link>
                     <button
                       type="button"
                       onClick={() => {
                         onClose()
-                        onAdd(product.id)
+                        if (hasChoices(product)) navigate(`/product/${product.id}`)
+                        else onAdd(quickKey(product))
                       }}
-                      aria-label={`Add ${product.name} to cart`}
+                      aria-label={hasChoices(product) ? `Choose options for ${product.name}` : `Add ${product.name} to cart`}
                       className="grid size-9 shrink-0 place-items-center rounded-full bg-white/10 transition duration-300 hover:bg-white hover:text-ink active:scale-90"
                     >
                       <Plus className="size-4" />

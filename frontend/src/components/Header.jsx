@@ -141,15 +141,27 @@ export default function Header({ count, onCart, onAdd }) {
             {searching && <SearchPanel key="search" onClose={closeSearch} onAdd={onAdd} />}
           </AnimatePresence>
 
-          {open && (
-            <nav className="grid border-t border-white/10 p-3 lg:hidden">
-              {links.map(([label, href]) => (
-                <Link key={label} to={href} onClick={() => setOpen(false)} className="rounded-xl px-3 py-3 font-semibold hover:bg-white/10">
-                  {label}
-                </Link>
-              ))}
-            </nav>
-          )}
+          <AnimatePresence>
+            {open && (
+              <motion.nav
+                className="overflow-hidden lg:hidden"
+                initial={{ height: 0 }}
+                animate={{ height: 'auto' }}
+                exit={{ height: 0 }}
+                transition={{ duration: 0.4, ease: [0.32, 0.72, 0, 1] }}
+              >
+                <div className="grid max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-white/10 p-3">
+                  {links.map(([label, href], index) => (
+                    <motion.div key={label} initial={{ opacity: 0, x: -14 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.08 + index * 0.04 }}>
+                      <Link to={href} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-3 font-semibold hover:bg-white/10">
+                        {label}
+                      </Link>
+                    </motion.div>
+                  ))}
+                </div>
+              </motion.nav>
+            )}
+          </AnimatePresence>
         </div>
       </div>
     </header>

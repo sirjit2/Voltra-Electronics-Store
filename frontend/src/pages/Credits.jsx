@@ -7,7 +7,7 @@ export default function Credits() {
     <PageLayout title="Photo credits" note="">
       <div className="wrap py-10">
         <p className="mt-3 max-w-2xl text-sm text-ink/60">
-          This is a portfolio demo. Product images come from brand and retailer pages and remain the property of their owners.
+          This is a portfolio demo. Product images come from brand and retailer pages and remain the property of their owners. Pictures of other colours come from Evo Store product pages.
         </p>
         <ul className="mt-8 divide-y divide-ink/10">
           {products.filter((product) => photos[product.id]?.source).map((product) => {

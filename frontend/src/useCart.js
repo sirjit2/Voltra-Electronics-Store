@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { products } from './catalog'
+import { cartItem } from './variants'
 
 const KEY = 'voltra-cart'
 
@@ -26,21 +27,22 @@ export function useCart() {
     }
   }, [quantities])
 
-  const change = (id, delta) =>
+  const change = (key, delta) =>
     setQuantities((current) => {
-      const next = { ...current, [id]: (current[id] ?? 0) + delta }
-      if (next[id] <= 0) delete next[id]
+      const next = { ...current, [key]: (current[key] ?? 0) + delta }
+      if (next[key] <= 0) delete next[key]
       return next
     })
 
-  const lines = products
-    .filter((product) => quantities[product.id])
-    .map((product) => ({ product, quantity: quantities[product.id] }))
+  const lines = Object.entries(quantities).flatMap(([key, quantity]) => {
+    const item = cartItem(products, key)
+    return item ? [{ ...item, quantity }] : []
+  })
 
   return {
     lines,
     change,
     count: lines.reduce((sum, line) => sum + line.quantity, 0),
-    total: lines.reduce((sum, line) => sum + line.quantity * line.product.price, 0),
+    total: lines.reduce((sum, line) => sum + line.quantity * line.price, 0),
   }
 }

@@ -14,7 +14,9 @@ export function searchProducts(items, query) {
   for (const product of items) {
     const category = categories.find((entry) => entry.slug === product.category)?.name ?? ''
     const name = squash(product.name)
-    const everything = [product.name, category, product.tagline ?? ''].map(squash).join(' ')
+    // Versions and colours count too, so "17 pro 1tb" or "flip red" find the model.
+    const versions = (product.variants ?? []).flatMap((v) => [v.tagline, ...Object.values(v.options), ...v.colors.map((c) => c.name)])
+    const everything = [product.name, category, product.tagline ?? '', ...versions].map((text) => squash(text ?? '')).join(' ')
     if (words.every((word) => name.includes(word))) inName.push(product)
     else if (words.every((word) => everything.includes(word))) elsewhere.push(product)
   }

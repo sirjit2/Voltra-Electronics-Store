@@ -12,6 +12,7 @@ import Audio from './pages/Audio'
 import Apple from './pages/Apple'
 import Laptops from './pages/Laptops'
 import Popular from './pages/Popular'
+import Product from './pages/Product'
 import Search from './pages/Search'
 import Home from './pages/Home'
 import Listing from './pages/Listing'
@@ -22,8 +23,8 @@ export default function App() {
   const [cartOpen, setCartOpen] = useState(false)
   const { pathname } = useLocation()
 
-  const add = (id) => {
-    cart.change(id, 1)
+  const add = (key) => {
+    cart.change(key, 1)
     setCartOpen(true)
   }
 
@@ -44,6 +45,7 @@ export default function App() {
             <Route path="/audio" element={<Audio onAdd={add} />} />
             <Route path="/accessories" element={<Accessories onAdd={add} />} />
             <Route path="/console" element={<Console onAdd={add} />} />
+            <Route path="/product/:id" element={<Product onAdd={add} />} />
             <Route path="/:slug" element={<Listing onAdd={add} />} />
             <Route path="*" element={<Home onAdd={add} />} />
           </Routes>

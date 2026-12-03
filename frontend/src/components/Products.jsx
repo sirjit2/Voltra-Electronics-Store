@@ -9,7 +9,7 @@ export default function Products({ onAdd }) {
   return (
     <section
       id="products"
-      className="rounded-[2.5rem] bg-paper py-24 text-ink sm:py-32"
+      className="rounded-[2.5rem] bg-paper py-16 text-ink sm:py-32"
     >
       <div className="wrap">
         <Reveal>
@@ -21,7 +21,7 @@ export default function Products({ onAdd }) {
           </h2>
         </Reveal>
 
-        <ProductGrid items={popularProducts.slice(0, 8)} onAdd={onAdd} />
+        <ProductGrid items={popularProducts.slice(0, 8)} onAdd={onAdd} swipe />
 
         <div className="mt-12 text-center">
           <Link

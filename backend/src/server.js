@@ -1,7 +1,7 @@
 import express from 'express'
 import { db } from './db.js'
 
-const columns = 'id, name, category, tagline, price, image, caption, popular'
+const columns = 'id, name, category, tagline, price, image, caption, popular, variants'
 const app = express()
 const port = process.env.PORT || 4000
 

@@ -5,6 +5,7 @@ A landing page for an electronics store, built with React, JavaScript, Vite and 
 ## Features
 
 - A page for each category, plus a popular picks page
+- A page for each product, to choose its version and colour
 - Shopping cart saved in the browser
 - Order by email
 - Layout for desktop and mobile
@@ -59,7 +60,9 @@ Run these inside `frontend/`.
 
 ## Editing store content
 
-Products and prices are in `backend/db/products.json`; run `npm run db:seed` after changing them. Deleted products stay in the database until removed there. Store details and category tiles are in `frontend/src/data.js`.
+Products and prices are in `backend/db/products.json`; run `npm run db:seed` after changing them. Products deleted from the file are removed from the database too.
+
+Each entry is one model. Its `variants` list holds the versions: `options` (such as Storage), `price`, `image` and `colors`. The entry's own `price` is the lowest of them, shown on the card. Store details and category tiles are in `frontend/src/data.js`.
 
 ## Product photos
 
